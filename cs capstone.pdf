@@ -1,0 +1,623 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R] /Count 7 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R  >>
+endobj
+7 0 obj
+<< /Length 6332 >>
+stream
+0.06 0.11 0.22 rg 46 690 503 105 re f
+BT 0.22 0.74 0.97 rg /F2 9.5 Tf 62 766 Td (CAPSTONE PROJECT REPORT  |  CO1 - CO4) Tj ET
+BT 1 1 1 rg /F2 20 Tf 62 740 Td (Beginner Developer Ecosystem Portfolio) Tj ET
+BT 0.82 0.87 0.94 rg /F1 10.5 Tf 62 716 Td (Repository: DeveloperPortfolio  |  K.R. Mangalam University) Tj ET
+0.6 w 0.90 0.93 0.97 rg 0.75 0.80 0.88 RG 46 668 503 16 re B
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 52 673 Td (Field) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 187 673 Td (Student & Submission Details) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 650.5 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 656 Td (Student Name) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 187 656 Td (Avnish Kumar) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 633 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 638.5 Td (Roll Number) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 187 638.5 Td (2601010004) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 615.5 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 621 Td (Program & Batch) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 187 621 Td (B.Tech Computer Science & Engineering \(Core\) | Batch 2026 - 2030) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 598 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 603.5 Td (University) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 187 603.5 Td (K.R. Mangalam University) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 580.5 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 586 Td (Email) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 187 586 Td (avnishkumar8340@gmail.com) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 551.5 503 29 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 568.5 Td (GitHub Profile & Repo) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 187 568.5 Td (https://github.com/aevnx |) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 187 557 Td (https://github.com/aevnx/DeveloperPortfolio) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 534 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 539.5 Td (LinkedIn Profile) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 187 539.5 Td (https://www.linkedin.com/in/avnish-kumar-049a90430/) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 516.5 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 522 Td (GitHub Pages Site) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 187 522 Td (https://aevnx.github.io/DeveloperPortfolio) Tj ET
+BT 0.08 0.22 0.48 rg /F2 10.5 Tf 46 492.5 Td (Required Repository Directory Structure) Tj ET
+0.6 w 0.80 0.85 0.92 RG 46 488.5 m 549 488.5 l S
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 361.5 503 122 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 475.5 Td (DeveloperPortfolio/) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 464.3 Td (|-- Linux/          Q1 - CO1 | system_profile.md, commands_output.txt) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 453.1 Td (|-- ShellScripts/   Q2 - CO2 | sysinfo.sh, sysinfo_output.txt, backup.sh) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 441.9 Td (|-- API/            Q3 - CO3 | github_profile.json, sample_posts.json, fetch_api.py...) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 430.7 Td (|-- Portfolio/      Q4 - CO4 | resume.pdf, learning_roadmap.md) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 419.5 Td (|-- Screenshots/    Supporting verification screenshots + checklist README.md) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 408.3 Td (|-- .gitignore      Ignores __pycache__/, pycache/, *.pyc, .env, .DS_Store, *.tar.gz) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 397.1 Td (|-- .gitattributes  Enforces LF line endings on *.sh and binary mode on *.pdf, *.png) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 385.9 Td (|-- index.html      GitHub Pages personal portfolio website) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 374.7 Td (-- README.md       Root project overview linking all sections, profiles, and screen...) Tj ET
+0.08 0.14 0.26 rg 46 341.5 503 22 re f
+BT 1 1 1 rg /F2 10.5 Tf 54 348.5 Td (Q1 \(CO1\)  Linux Commands & System Documentation \(25 Marks\)) Tj ET
+BT 0.08 0.22 0.48 rg /F2 10.5 Tf 46 319.5 Td (Step 1: Workstation System Profile \(Linux/system_profile.md\)) Tj ET
+0.6 w 0.80 0.85 0.92 RG 46 315.5 m 549 315.5 l S
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 302.5 Td (Hardware and operating system details recorded for the local workstation) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 289 Td (\(LAPTOP-GNTERQR1\). Fields marked [Verify on Linux] indicate values to refresh) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 275.5 Td (from lscpu, free -h, lsblk, and uname -a in the Linux terminal during lab) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 262 Td (verification.) Tj ET
+0.6 w 0.90 0.93 0.97 rg 0.75 0.80 0.88 RG 46 241.5 503 16 re B
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 52 246.5 Td (Component) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 202 246.5 Td (Specification) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 212.5 503 29 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 229.5 Td (CPU Model & Cores) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 202 229.5 Td (13th Gen Intel\(R\) Core\(TM\) i5-13450HX \(16 logical processors;) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 202 218 Td (verify physical cores via lscpu\)) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 195 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 200.5 Td (Total & Available RAM) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 202 200.5 Td ([Run free -h on Linux terminal to record Total and Available RAM]) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 166 503 29 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 183 Td (Primary Storage & Type) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 202 183 Td (~474.5 GiB \(509.5 GB total, ~352.3 GiB free on C:\\; confirm) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 202 171.5 Td (SSD/NVMe via lsblk\)) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 137 503 29 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 154 Td (OS & Kernel Version) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 202 154 Td (Host: Windows 11 \(NT 10.0.26300.0\) - [Run uname -a and) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 202 142.5 Td (/etc/os-release on Linux]) Tj ET
+BT 0.08 0.22 0.48 rg /F2 10.5 Tf 46 113 Td (Step 2: Binary Number Representation) Tj ET
+0.6 w 0.80 0.85 0.92 RG 46 109 m 549 109 l S
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 96.0000000000001 Td (1. Manual Conversion: Decimal 75 to Binary \(repeated division by 2\):) Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 44 m 549 44 l S
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 32 Td (DeveloperPortfolio Capstone - Avnish Kumar \(2601010004\) | K.R. Mangalam University) Tj ET
+BT 0.45 0.50 0.58 rg /F1 8 Tf 498 32 Td (Page 1 of 7) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R  >>
+endobj
+9 0 obj
+<< /Length 8459 >>
+stream
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 812 Td (Avnish Kumar | Roll No: 2601010004 | DeveloperPortfolio Capstone \(CO1-CO4\)) Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 806 m 549 806 l S
+0.6 w 0.90 0.93 0.97 rg 0.75 0.80 0.88 RG 46 781 503 16 re B
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 52 786 Td (Step) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 117 786 Td (Division) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 262 786 Td (Quotient) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 392 786 Td (Remainder) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 763.5 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 769 Td (1) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 117 769 Td (75 / 2) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 262 769 Td (37) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 392 769 Td (1 \(LSB\)) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 746 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 751.5 Td (2) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 117 751.5 Td (37 / 2) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 262 751.5 Td (18) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 392 751.5 Td (1) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 728.5 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 734 Td (3) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 117 734 Td (18 / 2) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 262 734 Td (9) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 392 734 Td (0) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 711 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 716.5 Td (4) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 117 716.5 Td (9 / 2) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 262 716.5 Td (4) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 392 716.5 Td (1) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 693.5 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 699 Td (5) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 117 699 Td (4 / 2) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 262 699 Td (2) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 392 699 Td (0) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 676 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 681.5 Td (6) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 117 681.5 Td (2 / 2) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 262 681.5 Td (1) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 392 681.5 Td (0) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 658.5 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 664 Td (7) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 117 664 Td (1 / 2) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 262 664 Td (0) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 392 664 Td (1 \(MSB\)) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 638.5 Td (Reading remainders from bottom \(MSB\) to top \(LSB\): 75_10 = 1001011_2 \(64 + 8 + 2) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 625 Td (+ 1 = 75\).) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 608.5 Td (2. Binary 110101 to Decimal \(Positional Weight Method\):) Tj ET
+0.6 w 0.90 0.93 0.97 rg 0.75 0.80 0.88 RG 46 588 503 16 re B
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 52 593 Td (Bit Position) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 167 593 Td (5) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 231 593 Td (4) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 295 593 Td (3) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 359 593 Td (2) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 423 593 Td (1) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 487 593 Td (0) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 570.5 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 576 Td (Binary Digit) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 167 576 Td (1) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 231 576 Td (1) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 295 576 Td (0) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 359 576 Td (1) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 423 576 Td (0) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 487 576 Td (1) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 553 503 17.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 558.5 Td (Positional Weight) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 167 558.5 Td (2^5 = 32) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 231 558.5 Td (2^4 = 16) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 295 558.5 Td (2^3 = 8) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 359 558.5 Td (2^2 = 4) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 423 558.5 Td (2^1 = 2) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 487 558.5 Td (2^0 = 1) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 524 503 29 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 541 Td (Contribution) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 167 541 Td (1 x 32 =) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 167 529.5 Td (32) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 231 541 Td (1 x 16 =) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 231 529.5 Td (16) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 295 541 Td (0 x 8 = 0) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 359 541 Td (1 x 4 = 4) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 423 541 Td (0 x 2 = 0) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 487 541 Td (1 x 1 = 1) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 504 Td (Sum of positional contributions: 32 + 16 + 0 + 4 + 0 + 1 = 53. Therefore,) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 490.5 Td (110101_2 = 53_10.) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 474 Td (3. Why Computers Use Binary: Computers use binary internally because digital) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 460.5 Td (hardware is built from billions of microscopic transistor switches that reliably) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 447 Td (represent two distinct physical voltage states - ON \(1\) and OFF \(0\) - maximizing) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 433.5 Td (signal stability and noise immunity during computation and storage.) Tj ET
+BT 0.08 0.22 0.48 rg /F2 10.5 Tf 46 413 Td (Step 3: Linux Command Outputs Capture \(Linux/commands_output.txt\)) Tj ET
+0.6 w 0.80 0.85 0.92 RG 46 409 m 549 409 l S
+BT 0.25 0.32 0.42 rg /F2 9 Tf 46 396 Td (Command prepared to populate Linux/commands_output.txt on Linux terminal:) Tj ET
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 314.8 503 77.2 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 384 Td ({) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 372.8 Td (  echo '=== 1. ls -la ~ ==='; ls -la ~) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 361.6 Td (  echo -e '\\n=== 2. ps aux | head -10 ==='; ps aux | head -10) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 350.4 Td (  echo -e '\\n=== 3. df -h ==='; df -h) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 339.2 Td (  echo -e '\\n=== 4. free -h ==='; free -h) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 328 Td (} > Linux/commands_output.txt) Tj ET
+0.08 0.14 0.26 rg 46 294.8 503 22 re f
+BT 1 1 1 rg /F2 10.5 Tf 54 301.8 Td (Q2 \(CO2\)  Shell Scripting & Automation \(25 Marks\)) Tj ET
+BT 0.08 0.22 0.48 rg /F2 10.5 Tf 46 272.8 Td (Script 2A: ShellScripts/sysinfo.sh \(Git mode: 100755\)) Tj ET
+0.6 w 0.80 0.85 0.92 RG 46 268.8 m 549 268.8 l S
+BT 0.25 0.32 0.42 rg /F2 9 Tf 46 255.8 Td (ShellScripts/sysinfo.sh) Tj ET
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 62.6000000000001 503 189.2 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 243.8 Td (#!/usr/bin/env bash) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 232.6 Td (# Author: Avnish Kumar \(Roll No: 2601010004\)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 221.4 Td (# Script: sysinfo.sh - Generates a formatted system information report.) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 210.2 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 199 Td (set -euo pipefail) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 187.8 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 176.6 Td (STUDENT_NAME="Avnish Kumar") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 165.4 Td (ROLL_NO="2601010004") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 154.2 Td (CURRENT_DATE="$\(date '+%Y-%m-%d %H:%M:%S %Z'\)") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 143 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 131.8 Td (# Extract CPU model and core count from lscpu \(fallback to /proc/cpuinfo\)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 120.6 Td (if command -v lscpu >/dev/null 2>&1; then) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 109.4 Td (  CPU_MODEL="$\(lscpu | awk -F: '/Model name/ {gsub\(/^[ \\t]+/, "", $2\); print $2; ex...) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 98.2000000000002 Td (  CPU_CORES="$\(lscpu | awk -F: '/^CPU\\\(s\\\):/ {gsub\(/^[ \\t]+/, "", $2\); print $2; ex...) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 87.0000000000002 Td (else) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 75.8000000000002 Td (  CPU_MODEL="$\(awk -F: '/model name/ {gsub\(/^[ \\t]+/, "", $2\); print $2; exit}' /pr...) Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 44 m 549 44 l S
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 32 Td (DeveloperPortfolio Capstone - Avnish Kumar \(2601010004\) | K.R. Mangalam University) Tj ET
+BT 0.45 0.50 0.58 rg /F1 8 Tf 498 32 Td (Page 2 of 7) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R  >>
+endobj
+11 0 obj
+<< /Length 6714 >>
+stream
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 812 Td (Avnish Kumar | Roll No: 2601010004 | DeveloperPortfolio Capstone \(CO1-CO4\)) Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 806 m 549 806 l S
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 547.8 503 245.2 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 785 Td (  CPU_CORES="$\(nproc 2>/dev/null || grep -c '^processor' /proc/cpuinfo\)") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 773.8 Td (fi) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 762.6 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 751.4 Td (# Extract total and used memory using free -h and awk) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 740.2 Td (TOTAL_MEM="$\(free -h | awk '/^Mem:/ {print $2}'\)") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 729 Td (USED_MEM="$\(free -h | awk '/^Mem:/ {print $3}'\)") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 717.8 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 706.6 Td (echo "============================================================") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 695.4 Td (echo "  System Information Report") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 684.2 Td (echo "  Student: ${STUDENT_NAME} | Roll No: ${ROLL_NO} | Date: ${CURRENT_DATE}") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 673 Td (echo "============================================================") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 661.799999999999 Td (echo "CPU Model    : ${CPU_MODEL:-Unknown}") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 650.599999999999 Td (echo "CPU Cores    : ${CPU_CORES:-Unknown}") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 639.399999999999 Td (echo "Total Memory : ${TOTAL_MEM:-Unknown}") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 628.199999999999 Td (echo "Used Memory  : ${USED_MEM:-Unknown}") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 616.999999999999 Td (echo "------------------------------------------------------------") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 605.799999999999 Td (echo "Top 3 Processes by CPU Usage:") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 594.599999999999 Td (printf "%-8s %-12s %-20s %s\\n" "PID" "USER" "COMMAND" "%CPU") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 583.399999999999 Td (ps aux | awk 'NR > 1' | sort -k3 -nr | head -n 3 | awk '{printf "%-8s %-12s %-20s %...) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 572.199999999999 Td (echo "============================================================") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 560.999999999999 Td (echo "Report generated successfully.") Tj ET
+BT 0.08 0.22 0.48 rg /F2 10.5 Tf 46 535.799999999999 Td (Script 2B: ShellScripts/backup.sh \(Git mode: 100755\)) Tj ET
+0.6 w 0.80 0.85 0.92 RG 46 531.799999999999 m 549 531.799999999999 l S
+BT 0.25 0.32 0.42 rg /F2 9 Tf 46 518.799999999999 Td (ShellScripts/backup.sh) Tj ET
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 67.9999999999991 503 446.8 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 506.799999999999 Td (#!/usr/bin/env bash) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 495.599999999999 Td (# Author: Avnish Kumar \(Roll No: 2601010004\)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 484.399999999999 Td (# Script: backup.sh - Creates a timestamped .tar.gz backup archive of a target folder.) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 473.199999999999 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 461.999999999999 Td (set -euo pipefail) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 450.799999999999 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 439.599999999999 Td (# Validate that a source folder argument was provided) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 428.399999999999 Td (if [ "$#" -lt 1 ] || [ -z "${1:-}" ]; then) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 417.199999999999 Td (  echo "Usage: ./backup.sh <folder>") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 405.999999999999 Td (  exit 1) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 394.799999999999 Td (fi) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 383.599999999999 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 372.399999999999 Td (SOURCE_FOLDER="${1%/}") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 361.199999999999 Td (# Handle root "/" edge case if someone passes "/") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 349.999999999999 Td (if [ -z "$SOURCE_FOLDER" ]; then) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 338.799999999999 Td (  SOURCE_FOLDER="/") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 327.599999999999 Td (fi) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 316.399999999999 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 305.199999999999 Td (# Validate that the target folder exists) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 293.999999999999 Td (if [ ! -d "$SOURCE_FOLDER" ]; then) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 282.799999999999 Td (  echo "Error: Source folder '$1' does not exist or is not a directory." >&2) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 271.599999999999 Td (  exit 1) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 260.399999999999 Td (fi) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 249.199999999999 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 237.999999999999 Td (BACKUP_DIR="$HOME/DeveloperPortfolio_Backups") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 226.799999999999 Td (LOG_FILE="$BACKUP_DIR/backup.log") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 215.599999999999 Td (TIMESTAMP="$\(date '+%Y-%m-%d_%H-%M-%S'\)") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 204.399999999999 Td (LOG_TIME="$\(date '+%Y-%m-%d %H:%M:%S'\)") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 193.199999999999 Td (ARCHIVE_NAME="backup_${TIMESTAMP}.tar.gz") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 181.999999999999 Td (ARCHIVE_PATH="${BACKUP_DIR}/${ARCHIVE_NAME}") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 170.799999999999 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 159.599999999999 Td (mkdir -p "$BACKUP_DIR") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 148.399999999999 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 137.199999999999 Td (PARENT_DIR="$\(cd "$\(dirname "$SOURCE_FOLDER"\)" && pwd\)") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 125.999999999999 Td (TARGET_NAME="$\(basename "$SOURCE_FOLDER"\)") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 114.799999999999 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 103.599999999999 Td (if tar -czf "$ARCHIVE_PATH" -C "$PARENT_DIR" "$TARGET_NAME"; then) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 92.3999999999994 Td (  ARCHIVE_SIZE="$\(du -h "$ARCHIVE_PATH" | awk '{print $1}'\)") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 81.1999999999994 Td (  echo "Backup successful: ${ARCHIVE_NAME} \(${ARCHIVE_SIZE}\) saved to ${BACKUP_DIR}") Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 44 m 549 44 l S
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 32 Td (DeveloperPortfolio Capstone - Avnish Kumar \(2601010004\) | K.R. Mangalam University) Tj ET
+BT 0.45 0.50 0.58 rg /F1 8 Tf 498 32 Td (Page 3 of 7) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R  >>
+endobj
+13 0 obj
+<< /Length 5756 >>
+stream
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 812 Td (Avnish Kumar | Roll No: 2601010004 | DeveloperPortfolio Capstone \(CO1-CO4\)) Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 806 m 549 806 l S
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 715.8 503 77.2 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 785 Td (  echo "[${LOG_TIME}] SUCCESS: Created ${ARCHIVE_PATH} \(${ARCHIVE_SIZE}\) from ${SOU...) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 773.8 Td (else) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 762.6 Td (  echo "Error: Failed to create backup archive for '$SOURCE_FOLDER'." >&2) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 751.4 Td (  echo "[${LOG_TIME}] FAILED: Could not back up ${SOURCE_FOLDER}" >> "$LOG_FILE") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 740.2 Td (  exit 1) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 729 Td (fi) Tj ET
+BT 0.08 0.22 0.48 rg /F2 10.5 Tf 46 703.8 Td (Execution & Verification Commands \(Linux\)) Tj ET
+0.6 w 0.80 0.85 0.92 RG 46 699.8 m 549 699.8 l S
+BT 0.25 0.32 0.42 rg /F2 9 Tf 46 686.8 Td (Run scripts with executable permissions and capture output + screenshot:) Tj ET
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 628 503 54.8 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 674.8 Td (chmod +x ShellScripts/sysinfo.sh ShellScripts/backup.sh) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 663.6 Td (./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 652.4 Td (./ShellScripts/backup.sh ~/DeveloperPortfolio) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 641.2 Td (# Capture terminal screenshot of backup.sh success output -> Screenshots/backup_dem...) Tj ET
+0.08 0.14 0.26 rg 46 608 503 22 re f
+BT 1 1 1 rg /F2 10.5 Tf 54 615 Td (Q3 \(CO3\)  GitHub Repository & API Interaction \(25 Marks\)) Tj ET
+BT 0.08 0.22 0.48 rg /F2 10.5 Tf 46 586 Td (Part A: Repository Quality & Conventional Commit History) Tj ET
+0.6 w 0.80 0.85 0.92 RG 46 582 m 549 582 l S
+BT 0.11 0.31 0.85 rg /F2 9.5 Tf 54 569 Td (*) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 569 Td (Public repository name: DeveloperPortfolio \(with .gitignore, README.md,) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 556 Td (and all 5 required folders\).) Tj ET
+BT 0.11 0.31 0.85 rg /F2 9.5 Tf 54 541 Td (*) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 541 Td (Git commit history verified locally via 'git log --oneline' \(9) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 528 Td (Conventional Commits\):) Tj ET
+BT 0.25 0.32 0.42 rg /F2 9 Tf 46 513 Td (git log --oneline \(observed repository history\):) Tj ET
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 398.2 503 110.8 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 501 Td (5e45ded chore: mark pdf and png assets as binary in gitattributes) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 489.8 Td (7f882ec feat: add GitHub Pages portfolio website) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 478.6 Td (fb6d32f docs: add personalised learning roadmap) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 467.4 Td (d9c0c03 docs: add technical resume PDF) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 456.2 Td (bb9cb97 docs: add project README and screenshot checklist) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 445 Td (d66db8f data: add GitHub and JSONPlaceholder API responses and summary) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 433.8 Td (9631d2d feat\(scripts\): add executable sysinfo.sh and backup.sh automation scripts) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 422.6 Td (4d19d5d docs: add system profile and Linux command outputs) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 411.4 Td (15f88bd chore: initialize DeveloperPortfolio repository and .gitignore) Tj ET
+BT 0.25 0.32 0.42 rg /F2 9 Tf 46 390.2 Td (.gitignore) Tj ET
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 185.8 503 200.4 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 378.2 Td (# Python cache and bytecode) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 367 Td (__pycache__/) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 355.8 Td (pycache/) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 344.6 Td (*.pyc) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 333.4 Td (*.pyo) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 322.2 Td (*.pyd) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 311 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 299.8 Td (# Environment variables & secrets) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 288.6 Td (.env) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 277.4 Td (.env.*) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 266.2 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 255 Td (# OS metadata files) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 243.8 Td (.DS_Store) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 232.6 Td (Thumbs.db) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 221.4 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 210.2 Td (# Local backup archives) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 199 Td (*.tar.gz) Tj ET
+BT 0.08 0.22 0.48 rg /F2 10.5 Tf 46 173.8 Td (Part B: REST API Interaction & Analysis \(API/api_summary.md\)) Tj ET
+0.6 w 0.80 0.85 0.92 RG 46 169.8 m 549 169.8 l S
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 156.8 Td (What is a REST API? A REST API \(Representational State Transfer Application) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 143.3 Td (Programming Interface\) is a web-based interface that lets client applications) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 129.8 Td (communicate with a server over standard HTTP methods such as GET, POST, PUT, and) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 116.3 Td (DELETE. Every resource is identified by a URL endpoint, and the server typically) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 102.8 Td (returns structured JSON data.) Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 44 m 549 44 l S
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 32 Td (DeveloperPortfolio Capstone - Avnish Kumar \(2601010004\) | K.R. Mangalam University) Tj ET
+BT 0.45 0.50 0.58 rg /F1 8 Tf 498 32 Td (Page 4 of 7) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R  >>
+endobj
+15 0 obj
+<< /Length 6396 >>
+stream
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 812 Td (Avnish Kumar | Roll No: 2601010004 | DeveloperPortfolio Capstone \(CO1-CO4\)) Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 806 m 549 806 l S
+0.6 w 0.90 0.93 0.97 rg 0.75 0.80 0.88 RG 46 781 503 16 re B
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 52 786 Td (HTTP Status) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 142 786 Td (Meaning) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 262 786 Td (Observed Usage) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 752 503 29 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 769 Td (200 OK) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 142 769 Td (Request succeeded) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 262 769 Td (Server returned the JSON payload for /users/aevnx or) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 262 757.5 Td (/posts.) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 723 503 29 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 740 Td (404 Not Found) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 142 740 Td (Resource not found) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 262 740 Td (Returned when querying a non-existent GitHub user or) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 262 728.5 Td (invalid URL path.) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 703 Td (jq Filter Breakdown: cat API/github_profile.json | jq '{name:.name,) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.6 Tf 46 689.5 Td (repos:.public_repos, followers:.followers, joined:.created_at}') Tj ET
+BT 0.11 0.31 0.85 rg /F2 9.5 Tf 54 673 Td (*) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 673 Td ({ ... } constructs a compact JSON object containing only the four) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 660 Td (requested fields.) Tj ET
+BT 0.11 0.31 0.85 rg /F2 9.5 Tf 54 645 Td (*) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 645 Td (name:.name maps the profile name; repos:.public_repos extracts public) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 632 Td (repository count.) Tj ET
+BT 0.11 0.31 0.85 rg /F2 9.5 Tf 54 617 Td (*) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 617 Td (followers:.followers extracts follower count; joined:.created_at maps) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 604 Td (the ISO-8601 join timestamp.) Tj ET
+BT 0.11 0.31 0.85 rg /F2 9.5 Tf 54 589 Td (*) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 589 Td (cat API/sample_posts.json | jq length counts the top-level post elements) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 576 Td (in the JSONPlaceholder array \(100 posts\).) Tj ET
+BT 0.25 0.32 0.42 rg /F2 9 Tf 46 561 Td (API/fetch_api.py \(Python stdlib API fetcher\)) Tj ET
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 65.4 503 491.6 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 549 Td (#!/usr/bin/env python3) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 537.8 Td ("""Fetch GitHub user profile and JSONPlaceholder posts and save them as JSON.""") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 526.6 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 515.4 Td (import json) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 504.2 Td (import pathlib) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 493 Td (import urllib.error) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 481.8 Td (import urllib.request) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 470.6 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 459.4 Td (API_DIR = pathlib.Path\(__file__\).resolve\(\).parent) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 448.2 Td (GITHUB_USER = "aevnx") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 437 Td (GITHUB_URL = f"https://api.github.com/users/{GITHUB_USER}") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 425.8 Td (POSTS_URL = "https://jsonplaceholder.typicode.com/posts") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 414.6 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 403.4 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 392.2 Td (def fetch_json\(url: str\) -> tuple[int, object]:) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 381 Td (    """Perform a GET request and return \(status_code, parsed_json\).""") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 369.8 Td (    req = urllib.request.Request\() Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 358.6 Td (        url,) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 347.4 Td (        headers={) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 336.2 Td (            "Accept": "application/json",) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 325 Td (            "User-Agent": "DeveloperPortfolio-Capstone/1.0",) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 313.8 Td (        },) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 302.6 Td (    \)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 291.4 Td (    with urllib.request.urlopen\(req, timeout=15\) as resp:) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 280.2 Td (        status = resp.status) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 269 Td (        data = json.loads\(resp.read\(\).decode\("utf-8"\)\)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 257.8 Td (        return status, data) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 246.6 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 235.4 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 224.2 Td (def main\(\) -> None:) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 213 Td (    try:) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 201.8 Td (        gh_status, profile = fetch_json\(GITHUB_URL\)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 190.6 Td (        \(API_DIR / "github_profile.json"\).write_text\() Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 179.4 Td (            json.dumps\(profile, indent=2\) + "\\n", encoding="utf-8") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 168.2 Td (        \)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 157 Td (        summary = {) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 145.8 Td (            "name": profile.get\("name"\),) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 134.6 Td (            "repos": profile.get\("public_repos"\),) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 123.4 Td (            "followers": profile.get\("followers"\),) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 112.2 Td (            "joined": profile.get\("created_at"\),) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 101 Td (        }) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 89.8000000000002 Td (        print\(f"GitHub API HTTP {gh_status}:"\)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 78.6000000000002 Td (        print\(json.dumps\(summary, indent=2\)\)) Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 44 m 549 44 l S
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 32 Td (DeveloperPortfolio Capstone - Avnish Kumar \(2601010004\) | K.R. Mangalam University) Tj ET
+BT 0.45 0.50 0.58 rg /F1 8 Tf 498 32 Td (Page 5 of 7) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R  >>
+endobj
+17 0 obj
+<< /Length 7688 >>
+stream
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 812 Td (Avnish Kumar | Roll No: 2601010004 | DeveloperPortfolio Capstone \(CO1-CO4\)) Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 806 m 549 806 l S
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 603.8 503 189.2 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 785 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 773.8 Td (        posts_status, posts = fetch_json\(POSTS_URL\)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 762.6 Td (        \(API_DIR / "sample_posts.json"\).write_text\() Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 751.4 Td (            json.dumps\(posts, indent=2\) + "\\n", encoding="utf-8") Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 740.2 Td (        \)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 729 Td (        print\(f"JSONPlaceholder HTTP {posts_status}: saved {len\(posts\)} posts"\)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 717.8 Td (    except urllib.error.HTTPError as err:) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 706.6 Td (        print\(f"HTTP error {err.code} while requesting {err.url}: {err.reason}"\)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 695.4 Td (        raise SystemExit\(1\)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 684.2 Td (    except urllib.error.URLError as err:) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 673 Td (        print\(f"Network error: {err.reason}"\)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 661.799999999999 Td (        raise SystemExit\(1\)) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 650.599999999999 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 639.399999999999 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 628.199999999999 Td (if __name__ == "__main__":) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 616.999999999999 Td (    main\(\)) Tj ET
+0.08 0.14 0.26 rg 46 583.799999999999 503 22 re f
+BT 1 1 1 rg /F2 10.5 Tf 54 590.799999999999 Td (Q4 \(CO4\)  Developer Portfolio, Resume & Career Roadmap \(25 Marks\)) Tj ET
+BT 0.08 0.22 0.48 rg /F2 10.5 Tf 46 561.799999999999 Td (Part A: One-Page Technical Resume \(Portfolio/resume.pdf\)) Tj ET
+0.6 w 0.80 0.85 0.92 RG 46 557.799999999999 m 549 557.799999999999 l S
+BT 0.11 0.31 0.85 rg /F2 9.5 Tf 54 544.799999999999 Td (*) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 544.799999999999 Td (Saved as a verified 1-page A4 PDF at Portfolio/resume.pdf.) Tj ET
+BT 0.11 0.31 0.85 rg /F2 9.5 Tf 54 529.799999999999 Td (*) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 529.799999999999 Td (Includes header with Email, GitHub \(github.com/aevnx\), and LinkedIn) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 516.799999999999 Td (\(linkedin.com/in/avnish-kumar-049a90430\) clickable links.) Tj ET
+BT 0.11 0.31 0.85 rg /F2 9.5 Tf 54 501.799999999999 Td (*) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 501.799999999999 Td (Includes Education \(K.R. Mangalam University, B.Tech CSE Core, Batch) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 488.799999999999 Td (2026-2030, Roll No: 2601010004\), Technical Skills, DeveloperPortfolio) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 475.799999999999 Td (project entry, and Google Python Certification goal.) Tj ET
+BT 0.08 0.22 0.48 rg /F2 10.5 Tf 46 456.799999999999 Td (Part B: Personalised Learning Roadmap \(Portfolio/learning_roadmap.md\)) Tj ET
+0.6 w 0.80 0.85 0.92 RG 46 452.799999999999 m 549 452.799999999999 l S
+0.6 w 0.90 0.93 0.97 rg 0.75 0.80 0.88 RG 46 435.799999999999 503 16 re B
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 52 440.799999999999 Td (Timeline) Tj ET
+BT 0.08 0.12 0.20 rg /F2 8.8 Tf 177 440.799999999999 Td (Core Skills, Tools & Milestones) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 383.799999999999 503 52 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 423.799999999999 Td (Semester 1 \(Current\)) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 177 423.799999999999 Td (Learned components of computer hardware & software, Linux CLI, Binary) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 177 412.299999999999 Td (arithmetic, Bash automation \(sysinfo.sh, backup.sh\), Git/GitHub) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 177 400.799999999999 Td (Conventional Commits, REST APIs \(curl/jq/Python\), and Markdown.) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 177 389.299999999999 Td (Milestone: DeveloperPortfolio capstone.) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 343.299999999999 503 40.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 371.799999999999 Td (Semester 2 \(Next\)) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 177 371.799999999999 Td (Data Structures & Algorithms \(Python\), Relational Databases & SQL, Web) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 177 360.299999999999 Td (Basics \(HTML/CSS/JS\), and earning the Google Certification in Python) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 177 348.799999999999 Td (before end of Semester 2.) Tj ET
+0.6 w 1 1 1 rg 0.82 0.86 0.91 RG 46 302.799999999999 503 40.5 re B
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 52 331.299999999999 Td (Semester 3 Onwards) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 177 331.299999999999 Td (Specialization Track: Full-Stack Development - Backend APIs \(Python) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 177 319.799999999999 Td (FastAPI/Django or Node.js\), React frontend, PostgreSQL/MongoDB, Docker,) Tj ET
+BT 0.16 0.20 0.26 rg /F1 8.6 Tf 177 308.299999999999 Td (CI/CD with GitHub Actions, cloud deployment, and industry internships.) Tj ET
+BT 0.08 0.22 0.48 rg /F2 10.5 Tf 46 278.799999999999 Td (Part C & D: Profiles, Screenshots & GitHub Pages Website \(index.html\)) Tj ET
+0.6 w 0.80 0.85 0.92 RG 46 274.799999999999 m 549 274.799999999999 l S
+BT 0.11 0.31 0.85 rg /F2 9.5 Tf 54 261.799999999999 Td (*) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 261.799999999999 Td (GitHub Pages site built at root index.html featuring name, K.R. Mangalam) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 248.799999999999 Td (University, Batch 2026-2030, About Me, Technical Skills badges,) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 235.799999999999 Td (DeveloperPortfolio project card, and Contact links.) Tj ET
+BT 0.11 0.31 0.85 rg /F2 9.5 Tf 54 220.799999999999 Td (*) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 220.799999999999 Td (Deployment path: GitHub Settings -> Pages -> Deploy from a branch ->) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 207.799999999999 Td (main -> / \(root\) -> https://aevnx.github.io/DeveloperPortfolio.) Tj ET
+BT 0.11 0.31 0.85 rg /F2 9.5 Tf 54 192.799999999999 Td (*) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 192.799999999999 Td (Screenshots checklist \(Screenshots/README.md\): backup_demo.png,) Tj ET
+BT 0.15 0.19 0.25 rg /F1 9.5 Tf 66 179.799999999999 Td (github_profile.png, and linkedin_profile.png.) Tj ET
+BT 0.25 0.32 0.42 rg /F2 9 Tf 46 164.799999999999 Td (index.html \(HTML body structure - GitHub Pages portfolio\)) Tj ET
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 61.1999999999993 503 99.6 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 152.799999999999 Td (<body>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 141.599999999999 Td (  <div class="container">) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 130.399999999999 Td (    <header>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 119.199999999999 Td (      <span class="eyebrow">Beginner Developer Ecosystem Portfolio</span>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 107.999999999999 Td (      <h1>Avnish Kumar</h1>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 96.7999999999993 Td (      <p class="academic-meta">) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 85.5999999999993 Td (        <strong>K.R. Mangalam University</strong> &bull; B.Tech CSE Core &bull; Bat...) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 74.3999999999993 Td (      </p>) Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 44 m 549 44 l S
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 32 Td (DeveloperPortfolio Capstone - Avnish Kumar \(2601010004\) | K.R. Mangalam University) Tj ET
+BT 0.45 0.50 0.58 rg /F1 8 Tf 498 32 Td (Page 6 of 7) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 19 0 R  >>
+endobj
+19 0 obj
+<< /Length 3229 >>
+stream
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 812 Td (Avnish Kumar | Roll No: 2601010004 | DeveloperPortfolio Capstone \(CO1-CO4\)) Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 806 m 549 806 l S
+0.6 w 0.95 0.96 0.98 rg 0.82 0.85 0.90 RG 46 469.4 503 323.6 re B
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 785 Td (      <div class="header-actions">) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 773.8 Td (        <a class="btn btn-primary" href="https://github.com/aevnx/DeveloperPortfoli...) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 762.6 Td (        <a class="btn btn-secondary" href="./Portfolio/resume.pdf" target="_blank" ...) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 751.4 Td (        <a class="btn btn-secondary" href="https://www.linkedin.com/in/avnish-kumar...) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 740.2 Td (      </div>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 729 Td (    </header>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 717.8 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 706.6 Td (    <section id="about">) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 695.4 Td (      <h2>About Me</h2>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 684.2 Td (      <p class="about-text">) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 673 Td (        I am a first-year B.Tech Computer Science &amp; Engineering \(Core\) student ...) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 661.799999999999 Td (      </p>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 650.599999999999 Td (    </section>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 639.399999999999 Td () Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 628.199999999999 Td (    <section id="skills">) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 616.999999999999 Td (      <h2>Technical Skills</h2>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 605.799999999999 Td (      <div class="badge-grid">) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 594.599999999999 Td (        <span class="badge">Computer Hardware &amp; Software</span>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 583.399999999999 Td (        <span class="badge">Linux CLI</span>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 572.199999999999 Td (        <span class="badge">Bash Shell Scripting</span>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 560.999999999999 Td (        <span class="badge">Git &amp; GitHub</span>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 549.799999999999 Td (        <span class="badge">REST APIs \(curl &amp; jq\)</span>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 538.599999999999 Td (        <span class="badge">Python \(In Progress\)</span>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 527.399999999999 Td (        <span class="badge">Markdown</span>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 516.199999999999 Td (        <span class="badge">HTML5 &amp; CSS3</span>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 504.999999999999 Td (        <span class="badge">GitHub Pages</span>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 493.799999999999 Td (      </div>) Tj ET
+BT 0.12 0.15 0.22 rg /F3 8.2 Tf 54 482.599999999999 Td (    </section>) Tj ET
+0.5 w 0.85 0.88 0.92 RG 46 44 m 549 44 l S
+BT 0.45 0.50 0.58 rg /F1 8 Tf 46 32 Td (DeveloperPortfolio Capstone - Avnish Kumar \(2601010004\) | K.R. Mangalam University) Tj ET
+BT 0.45 0.50 0.58 rg /F1 8 Tf 498 32 Td (Page 7 of 7) Tj ET
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000156 00000 n 
+0000000226 00000 n 
+0000000301 00000 n 
+0000000369 00000 n 
+0000000516 00000 n 
+0000006899 00000 n 
+0000007046 00000 n 
+0000015556 00000 n 
+0000015705 00000 n 
+0000022471 00000 n 
+0000022620 00000 n 
+0000028428 00000 n 
+0000028577 00000 n 
+0000035025 00000 n 
+0000035174 00000 n 
+0000042914 00000 n 
+0000043063 00000 n 
+trailer
+<< /Size 20 /Root 1 0 R >>
+startxref
+46344
+%%EOF
